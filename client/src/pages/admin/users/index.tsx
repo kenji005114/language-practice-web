@@ -3,7 +3,7 @@ import { AdminLayout } from "../../../components/layout/admin"
 import { UserTableContainer } from "../../../containers/admin/users/table"
 import { gRPCClients } from "../../../gateways/gRPCClients"
 
-const UsersList: React.FC = () => {
+const Users: React.FC = () => {
   return (
     <>
       <AdminLayout>
@@ -13,4 +13,4 @@ const UsersList: React.FC = () => {
   )
 }
 
-export default UsersList
+export default Users
